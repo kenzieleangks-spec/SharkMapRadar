@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "sharkmapradar",
+  "version": "${version}",
+  "name": "Shark Map Radar",
+  "description": "Client-side minimap, full map, radar, and waypoints",
+  "authors": ["Vye78", "DrShark", "DeepSeek"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.shark.mapradar.SharkMapRadarMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "~1.21",
+    "java": ">=21"
+  }
+}
